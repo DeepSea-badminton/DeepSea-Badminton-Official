@@ -34,6 +34,8 @@ const historyData = [
  ,{ date: "2026-09-27", priority: 3, title: "武蔵村山オープン混合ダブルス大会 XD3🥈🥉" }
  ,{ date: "2026-10-25", priority: 3, title: "小平市民ミックス大会 XD2🥉" }
  ,{ date: "2026-11-15", priority: 3, title: "小平市民ダブルス大会 MD2🥇🥉WD2🥇" }
+ ,{ date: "2026-11-18", priority: 1, title: "練習開催100回記念イベント開催" }
+ ,{ date: "2026-11-28", priority: 3, title: "YTKCUP MD1🥉" }
 ];
 
 // ============================
